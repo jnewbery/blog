@@ -8,7 +8,8 @@ STATIC_PATHS = ["extra"]
 EXTRA_PATH_METADATA = {
     "extra/favicon.ico": {"path": "favicon.ico"},
     "extra/mpc-demo": {"path": "mpc-demo/index.html"},  # move mpc-demo to articles when no longer hosting the app on GCP
-    "extra/time-series-aggregation": {"path": "time-series-aggregation/index.html"},  # move mpc-demo to articles when no longer hosting the app on GCP
+    "extra/time-series-aggregation": {"path": "time-series-aggregation/index.html"},
+    "extra/mit-security-rountable-2020": {"path": "mit-security-rountable-2020/index.html"},  # redirect from old misspelled slug
 }
 
 TIMEZONE = "UTC"

@@ -15,7 +15,7 @@ things you’d need to do if you were serious about rejecting the work of the
 Bitcoin Core contributors.
 
 I’ve included a mix of enhancements that have been around for one or more
-releases, stuff that’s going in to 0.15 right now, and longer-term development
+releases, stuff that’s going into 0.15 right now, and longer-term development
 or research work. People who don’t actively follow the
 [bitcoin core github repository][bitcoin core github repo] probably aren’t
 aware of the wide range of work that the contributors are doing. Hopefully this
@@ -104,13 +104,13 @@ several exciting script upgrades under investigation, but the one that will
 probably get most attention in upcoming releases is Schnorr signature support.
 Schnorr signatures are an alternative signature scheme to the currently used
 ECDSA which allow multiple signatures to be added together or ‘aggregated’.
-This is a win for scalability (since if multiple signature are added together,
-the aggregated signatures takes up only as much space as one of input
+This is a win for scalability (since if multiple signatures are added together,
+the aggregated signature takes up only as much space as one of the input
 signatures), validation cost (since only one signature needs to be validated
 instead of many) and privacy (since an aggregated signature doesn’t reveal
 whether the input was a single signature or many signatures).
 
-Greg Maxwell, Pieter Wuille and Andrew Poesltra have been
+Greg Maxwell, Pieter Wuille and Andrew Poelstra have been
 [investigating Schnorr signature aggregation][sig agg], particularly working to
 make sure that the aggregation scheme is safe from the signature cancellation
 problem.
@@ -162,8 +162,8 @@ before doing their work, and other threads need to wait for that global lock to
 be released before they can continue with their work. Result: Bitcoin Core is
 not as able to do as much work in parallel as we’d like. If we can reduce the
 places where that global lock is grabbed and held, then Bitcoin Core would be
-able to things like run wallet tasks, validate blocks and serve blocks and
-transactions to peers simultaneously .
+able to do things like run wallet tasks, validate blocks and serve blocks and
+transactions to peers simultaneously.
 
 This is **very** delicate work and requires a deep understanding of Bitcoin Core’s
 multi-threading model. Get it wrong and you could easily cause crashes or

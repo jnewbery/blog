@@ -6,7 +6,7 @@ Summary: An interview with Christian Keroles about Bitcoin open source developme
 
 In [this
 interview](https://bitcoinmagazine.com/technical/interview-developing-bitcoin-with-john-newbery),
-I talked to Christian Keroles to discuss why I started Brink, and the process of
+I talked to Christian Keroles about why I started Brink, and the process of
 establishing the organization.
 
 Christian then turned the conversation to the bigger picture of Bitcoin

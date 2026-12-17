@@ -43,7 +43,7 @@ use similar infrastructure costs as for Australia, converted into GBP.
 
 #### Energy supply costs
 
-We’re not an energy price forecaster, so once again we turned to our friends at
+We’re not energy price forecasters, so once again we turned to our friends at
 [Cornwall Insight][] for our wholesale energy price curve. We’ve used the central
 case forecast for GB Day Ahead prices. To keep the model simple, we assume that
 the site owner takes the wholesale price for energy.
@@ -87,11 +87,12 @@ our baseline assumptions, which consist of:
 - Electricity demand for the site. In this project, we simply load in historical
   data, and then cast that forward to forecast future demand.
 - Economic characteristics, including markets that the site is exposed to,
-  network and retail tariffs, and cash flows between multiple participants For
-  this analysis, our business-as-usual scenario is very straightforward. We have
-  a demand curve for the shopping centre, along with a network tariff and
-  wholesale energy market prices that are both costs for the shopping centre
-  owner.
+  network and retail tariffs, and cash flows between multiple participants.
+
+For this analysis, our business-as-usual scenario is very straightforward. We
+have a demand curve for the shopping centre, along with a network tariff and
+wholesale energy market prices that are both costs for the shopping centre
+owner.
 
 We then build three alternative scenarios, each of which models a different
 sized EV charger. For each scenario, we configure the leasing cost of the asset
