@@ -5,4 +5,4 @@ Slug: noded-6
 Summary: A podcast recording with Pierre Rochard and Michael Goldstein.
 
 I [chatted with Pierre and Michael](https://noded.org/podcast/noded-060-with-john-newbery/)
-about about the Bitcoin test framework, the Core process, and Bitcoin hypotheticals.
+about the Bitcoin test framework, the Core process, and Bitcoin hypotheticals.

@@ -40,7 +40,7 @@ transaction signals that it is replaceable and other nodes will allow RBF
 transactions to replace the original if enough additional fee is attached. Since
 v0.14, Bitcoin Core has also included a `bumpfee` command which will create a
 replacement transaction for an unconfirmed transaction. v0.15 brings this
-functionality into the GUI. New transactions can be marked as ‘opt-in RPF’ and
+functionality into the GUI. New transactions can be marked as ‘opt-in RBF’ and
 stuck transactions can be bumped.
 
 This is great news for end-users who interact with Bitcoin Core through the GUI

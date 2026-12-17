@@ -76,7 +76,7 @@ projects. I’m sure that there are plenty of people out there who’d love to g
 involved, but just need a few pointers from established contributors. This
 program is for them.
 
-If either of these programs sound interesting to you, please check out the
+If either of these programs sounds interesting to you, please check out the
 [Hacker Residency website][residency website] for full details and consider
 applying. If you have any questions, comments or just want to talk about the
 Bitcoin community, please reach out to me on twitter [@jfnewbery][twitter].

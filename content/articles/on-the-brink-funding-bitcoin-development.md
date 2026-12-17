@@ -7,7 +7,7 @@ Summary: A discussion with Nic Carter about Brink and funding open source develo
 In [this interview](https://onthebrink-podcast.com/brink/), we talked about:
 
 - My history in Bitcoin open source development and how I came to found Brink
-- Why I left Chaincode and struck out on his own
+- Why I left Chaincode and struck out on my own
 - Brink’s mandate and foundational purpose
 - Lessons learned from the Bitcoin Foundation
 - The future of Bitcoin Optech
