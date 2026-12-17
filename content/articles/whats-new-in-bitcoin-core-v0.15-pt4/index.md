@@ -39,7 +39,7 @@ When using multi-wallet, each wallet is available through the bitcoin-cli
 command line tool and the JSON RPC interface. In v0.15 the GUI will only display
 and allow transactions to be created and signed on the first wallet. However,
 additional loaded wallets will continue to remain synced to the node and will
-continue to keep track of their balances and transaction which involve them.
+continue to keep track of their balances and transactions which involve them.
 This usage pattern, called ‘wallet warming’, is useful if you want your home
 node to keep track of the wallet’s transactions and balances, but transact with
 that wallet on different software (eg a separate instance of Bitcoin Core).

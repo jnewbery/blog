@@ -16,7 +16,7 @@ think they’re all interesting and instructive. If you’re not interested in t
 details and just want a high-level overview of what’s new, then [the release
 notes](https://bitcoincore.org/en/releases/0.15.0/) are a better place to look.
 
-We’ll start by getting under the hood and look at an implementation change.
+We’ll start by getting under the hood and looking at an implementation change.
 Users shouldn’t see any changes in behaviour from this change, except for their
 Bitcoin Core client performing much better.
 
@@ -27,14 +27,14 @@ Bitcoin Core client performing much better.
 
 Per-output chainstate db is a fantastic win in Initial Block Download time and
 general performance, as well as being a huge improvement in code simplicity. It
-also removes a potential DOS vector where an attacker could exhaust a node’s
+also removes a potential DoS vector where an attacker could exhaust a node’s
 memory with carefully constructed transactions. Users shouldn’t see any
 functional difference, but it gives such a performance improvement that it’s
 worth looking at in more detail.
 
 First, a bit of blockchain theory and history. The blockchain is simply an
 ordered log of the transactions that have been accepted by the network up to
-certain time. Once the blocks have been validated, that blockchain data is no
+a certain time. Once the blocks have been validated, that blockchain data is no
 longer useful to the node. What we’re actually interested in is the UTXO set —
 the set of all transaction outputs that have not yet been spent. All full nodes
 must keep a copy of this set so they can verify that transactions are spending

@@ -9,6 +9,6 @@ about establishing Brink to support open source Bitcoin protocol development.
 Topics covered:
 
 - Why I started Brink
-- How developer choose their priorities
+- How developers choose their priorities
 - Mentoring new developers
 - Bitcoin development culture

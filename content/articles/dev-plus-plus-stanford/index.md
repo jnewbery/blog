@@ -5,7 +5,7 @@ Slug: dev-plus-plus-stanford
 Summary: A series of educational talks at the Bitcoin Edge Dev++ event at Stanford.
 
 I gave a series of educational talks at the
-[Bitcoin Edge Dev++ event][devplusplus] at Stanford, immediately preceeding the
+[Bitcoin Edge Dev++ event][devplusplus] at Stanford, immediately preceding the
 [Scaling Bitcoin Conference][scaling].
 
 I covered the following topics:

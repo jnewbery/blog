@@ -20,7 +20,7 @@ has two electricity markets, and for today’s analysis we’re going to be
 focusing just on Great Britain (Northern Ireland shares an electricity market
 with Ireland).
 
-England, Scotland, and Wales share a single energy market with the same
+England, Scotland, and Wales share a single electricity market with the same
 renewables regulations and incentives. We’ll start by looking at GB’s
 renewables incentive schemes before we dive into the modelling.
 
@@ -100,7 +100,7 @@ given the tariffs that are currently available.
 <img src="{attach}value-of-rooftop-solar.webp" alt="Value of rooftop solar">
 
 Wholesale energy prices were suppressed throughout 2020, so even with a low
-export rate of 5p/kWh, households feeding in to the grid would have been ahead.
+export rate of 5p/kWh, households feeding into the grid would have been ahead.
 
 However, since mid 2021 wholesale prices have increased dramatically – a
 combination of increased demand after lockdowns and gas price rises driven by
@@ -137,7 +137,7 @@ opportunities for load shifting. We’ll also look at recent installation number
 for small-scale solar systems in the UK.
 
 It’s our hope that as the rate of rooftop solar adoption increases and high
-prices cause energy prosumers become more price-sensitive, we’ll see SEG
+prices cause energy prosumers to become more price-sensitive, we’ll see SEG
 licensees improve the export tariffs that they offer. Who knows, perhaps the
 SEG landscape may one day evolve into a truly competitive market where the SEG
 licensees are competing on the rate they offer generators!
