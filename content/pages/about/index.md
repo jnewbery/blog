@@ -4,18 +4,18 @@ Slug: about
 
 <img src="{attach}photo.jpg" class="center-img" style="max-width:300px">
 
-Hi. I'm John, a self-styled energy nerd. I'm currently studying for a
+Hi. I'm John, an energy nerd. I'm currently studying for a
 [Masters in Sustainable Energy][] at Imperial College London. My research
 focuses on the optimisation of power-to-heat and thermal energy storage in
 district heating systems, under price and heat demand uncertainty. I'm
 supervised by [Dr. Koen Van Dam][] and carrying out the research with [Green
 Hedge Infra GmbH][].
 
-Before going back to univeristy, I was one of the first software engineers
+Before going back to university, I was a founding software engineer
 at [Axle Energy][], flexing domestic energy assets like EV chargers and home
 batteries to respond to price signals and grid constraints. I built the
 dispatch, market integration, settlement and all the other systems needed to
-scale a team from 5 to 25 employees and a portfolio from couple of hundred to a
+scale a team from 5 to 25 employees and a portfolio from a couple of hundred to a
 few hundred thousand energy assets.
 
 Before Axle, I helped establish [Gridcog's][] UK and European presence as they
@@ -31,7 +31,7 @@ network.
 
 I also spent a lot of time mentoring and coaching newer contributors and supporting
 the broader Bitcoin developer community. Over the years, I ran or founded several
-initatives, including:
+initiatives, including:
 
 - **[Bitcoin Optech][]**: helping Bitcoin businesses adopt scaling technologies and
   bridging the gap between the Bitcoin open source community and enterprises
