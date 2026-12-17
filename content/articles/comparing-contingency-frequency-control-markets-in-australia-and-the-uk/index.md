@@ -36,7 +36,7 @@ system back into those operating parameters in the case of a fault (contingency
 services).
 
 One operating parameter that must be maintained for the grid to remain stable
-is the frequency of the A/C being delivered. In both the UK and Australia, the
+is the frequency of the AC being delivered. In both the UK and Australia, the
 frequency of the grid is 50Hz, with a narrow operating band around that
 specified frequency (49.8Hz – 50.2 Hz in the UK, 49.85Hz – 50.15 Hz in
 Australia). If the frequency strays outside that band, the system operator
@@ -46,7 +46,7 @@ the dispatch of generation and load, those resources are provided by market
 participants, and competitively bid for in specified time blocks.
 
 In Australia, AEMO operates six FCAS ([Frequency Control Ancillary Services][fcas])
-markets in the National Energy Market: fast raise and lower; slow raise and
+markets in the National Electricity Market: fast raise and lower; slow raise and
 lower; and delayed raise and lower. In the UK, National Grid ESO operates two
 DC ([Dynamic Containment][dc]) markets: low DC and high DC. These are relatively new
 services, with a soft launch for low DC in late 2020 and a full launch with low
@@ -71,7 +71,7 @@ entrants will drive down the price.
 Asset owners will also want to try to stack frequency support with some other
 value streams like wholesale arbitrage. On that front the NEM in Australia is
 very different from the UK with $16,000/MWh top-to-bottom price swings and 5
-minute settlement periods which are favourable to rapid operating
+minute settlement periods which are favourable to the rapid operating
 characteristics of batteries.
 
 ### Notes
@@ -84,6 +84,6 @@ characteristics of batteries.
 - All values presented in Australian dollars
 
 [original blog post]: https://gridcog.com/blog/comparing-contingency-frequency-control-markets-in-australia-and-the-uk
-[london sydney solar]: https://gridcognition.com/is-london-a-better-investment-for-solar-than-sydney/
+[london sydney solar]: https://gridcog.com/blog/is-london-a-better-investment-for-solar-than-sydney
 [fcas]: https://aemo.com.au/en/energy-systems/electricity/national-electricity-market-nem/system-operations/ancillary-services
 [dc]: https://www.nationalgrideso.com/industry-information/balancing-services/frequency-response-services/dynamic-containment

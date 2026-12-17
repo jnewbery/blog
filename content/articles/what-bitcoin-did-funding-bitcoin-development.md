@@ -1,4 +1,4 @@
-Title: What Bitcoin Did - Building a Bitcoin Developer Community
+Title: What Bitcoin Did - Funding Bitcoin Development
 Date: 2020-12-04
 Category: talks
 Slug: what-bitcoin-did-funding-bitcoin-development

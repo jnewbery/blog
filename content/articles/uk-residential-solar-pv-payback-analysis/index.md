@@ -19,7 +19,7 @@ suppliers are offering to customers.
 However, installing a PV system could still be a good investment for households
 who self-consume the majority of generated energy and so reduce the amount of
 energy purchased from their supplier. With the current energy price guarantee
-at an eye watering 34p/kWh from October 1st, solar is becoming an increasingly
+at an eye-watering 34p/kWh from October 1st, solar is becoming an increasingly
 attractive option for many households.
 
 ### Assumptions
@@ -36,7 +36,7 @@ using 1kW, 2kW, 3kW, 4kW and 5kW, all oriented 180° south at a tilt of 35°.
 - Sensitivity to energy supply costs assessed using 16p, 20p, 24p, 28p and 34p
 per kWh. That more or less bookends the pricing from the lows of the Covid era
 to October’s price cap.
-- Model is run both with and without export under an
+- Model is run both with and without export under a
 15p/kWh Smart Export Guarantee (SEG) tariff. That’s the best fixed rate
 available on the market today (Octopus Energy’s Fixed Outgoing tariff).
 - Solar
@@ -58,9 +58,8 @@ rate:
 
 <img src="{attach}10-year-npv.webp" alt="10 year NPV">
 
-Even without an export tariff, any size of solar array is a worthwhile
-investment if import tariffs stay at their elevated rate of 34p/kWh and excess
-generation can be sold at 15p/kWh. For systems without any export, only arrays
+If import tariffs stay at their elevated rate of 34p/kWh and excess generation
+can be sold at 15p/kWh, any size of solar array is a worthwhile investment. For systems without any export, only arrays
 sized at 1kW or 2kW will have a positive NPV after 10 years.
 
 #### Interval data
@@ -76,7 +75,7 @@ energy to the grid, and also reducing peak demand by just under one third.
 <img src="{attach}energy-flows-winter.webp" alt="Energy Flows in Winter">
 
 Even in winter, the PV system is exporting some excess generation to the grid
-on sunny days, but isn’t making much of a dent on consumed energy or peak
+on sunny days, but isn’t making much of a dent in consumed energy or peak
 demand.
 
 <img src="{attach}monthly-site-energy-balance.webp" alt="Monthly Site Energy Balance">
@@ -103,11 +102,11 @@ the PV system.
 
 Another way to answer the question of whether PV systems are a good investment
 is to look at whether new systems are actually being deployed. Fortunately, the
-Department of Business, Energy and Industrial Strategy publishes
+Department for Business, Energy and Industrial Strategy publishes
 [monthly figures of new solar capacity installations][solar installations],
 broken down by deployment size.
 
-Here’s the monthly small-scale (<50kW) installations in the UK over the past 12
+Here are the monthly small-scale (<50kW) installations in the UK over the past 12
 years:
 
 <img src="{attach}uk-solar-installations.webp" alt="UK Solar PV System Installations">
@@ -150,8 +149,8 @@ tariffs or SEG tariffs that accurately reflect the fair value of exported
 energy, it’s likely that more and more households will install small-scale
 solar generation to save money on their energy bills.
 
-[original blog post]: https://gridcog.com/blog/comparing-contingency-frequency-control-markets-in-australia-and-the-uk
-[previous post]: https://gridcognition.com/solar-export-tariffs-in-gb/
+[original blog post]: https://gridcog.com/blog/uk-residential-solar-pv-payback-analysis
+[previous post]: https://gridcog.com/blog/solar-export-tariffs-in-gb
 [london load shape]: https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households
 [solcast]: https://solcast.com/
 [solar installations]: https://www.gov.uk/government/statistics/solar-photovoltaics-deployment

@@ -15,7 +15,7 @@ performance for nodes that are in sync and keeping up with the blockchain.
 <p style="text-align:center;font-style:italic">Block validation: now up to 50% faster!</p>
 
 This is another great performance improvement, this time in new block validation
-time when the node is up to date with to the chain tip. Under normal
+time when the node is up to date with the chain tip. Under normal
 circumstances, blocks will now validate around 40–50% faster.
 
 How can we achieve such a dramatic speed-up? It starts from the observation that

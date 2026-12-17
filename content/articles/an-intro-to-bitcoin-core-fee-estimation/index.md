@@ -144,7 +144,7 @@ article._
 We’ll start by defining a couple of concepts that are used by the algorithm:
 _buckets_ and _targets_.
 
-Bitcoin transactions fee rates fall within an almost continuous range from 1
+Bitcoin transaction fee rates fall within an almost continuous range from 1
 satoshi per byte up to many hundreds of satoshis per byte, and even higher for
 some extreme outliers (See [Jochen Hoenicke’s visualisation][joho] for an idea of what
 the current mempool looks like). Keeping track of every fee rate attached to
@@ -160,7 +160,7 @@ rates, so the lowest bucket starts at 1s/B and extends to 1.1 s/B (10% higher).
 The next bucket is from 1.1 s/B to 1.21 s/B (10% higher than 1.1). The next
 bucket is from 1.21 to 10% higher than that, and so on. These
 exponentially-spaced intervals are extended all the way up to 10,000 s/B. The
-last bucket is anything at 9,400s/B and above. At todays exchange rate ($4200),
+last bucket is anything at 9,400s/B and above. At today’s exchange rate ($4200),
 that’s approximately $88 for a median sized transaction (225 bytes).
 
 The second concept is the number of blocks between a transaction entering the
@@ -231,7 +231,7 @@ Enter **estimateSmartFee()**, which is designed to do just that.
 
 2. For that target number, look at the largest bucket (anything above 9,400
    s/B) and verify that for that fee, the probability of being confirmed in
-   that number of transactions is at least 95%. (if this fails, then we’re really
+   that number of blocks is at least 95%. (If this fails, then we’re really
    in trouble — it’s saying that even paying the astronomical fee of 9,400 s/B is
    probably not going to be enough. Remember, that’s about $88 for a normal-sized
    transaction at today’s prices).
@@ -249,7 +249,7 @@ Enter **estimateSmartFee()**, which is designed to do just that.
 
 When calculating the probabilities for each
 target-bucket, the algorithm is smart enough to make sure that there’s a large
-enough sample size of transactions. That means that if there’s a small number
+enough sample size of transactions. That means that if there’s a small number of
 high-fee transactions which weren’t confirmed for some reason, the fee
 estimation algorithm won’t get thrown off.
 
@@ -296,8 +296,8 @@ operation and results, and the more difficult it is to argue that the algorithm
 is safe against manipulation.
 
 There are cases where the Bitcoin Core fee estimator does not perform well,
-notably when there are very rapid changes in the prevailing fee market. The fee
-estimations in Bitcoin Core v0.15 builds on the same framework as the v0.14
+notably when there are very rapid changes in the prevailing fee market. Fee
+estimation in Bitcoin Core v0.15 builds on the same framework as the v0.14
 algorithm, but has many improvements to make it more robust in the case of
 changing circumstances and outlier events. I’ll describe what those changes are
 in a future blog post.

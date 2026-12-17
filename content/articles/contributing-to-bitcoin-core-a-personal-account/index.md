@@ -148,7 +148,7 @@ good code, but there are many more: understanding what other people want from
 the project and working in the same direction as them rather than against them;
 enticing people to review and merge your PRs; making your communications in PRs
 and reviews clear, convincing and respectful; structuring your PRs to make the
-reviewers job easier; and cultivating good relationships with other
+reviewers’ job easier; and cultivating good relationships with other
 contributors are just some. Work on those skills. It’s no good writing awesome
 code if it’s doing something that people don’t want in the project, or if you
 can’t get anyone to review it. This is especially important if you’re a
@@ -158,13 +158,13 @@ response.
 
 #### Interested?
 
-My list isn’t complete and is no way prescriptive. Open source is a broad
+My list isn’t complete and is in no way prescriptive. Open source is a broad
 church, and everyone contributes in their own way.
 
 If you want a more practical primer on how to get started on contributing to
 Bitcoin Core, Jimmy Song has written a [superb introduction](https://bitcointechtalk.com/a-gentle-introduction-to-bitcoin-core-development-fdc95eaee6b8).
 
-Please reach out to me if have any thoughts or suggestions of your own, or if
+Please reach out to me if you have any thoughts or suggestions of your own, or if
 you want help getting started. I’m always happy to help people get their first
 commit merged!
 

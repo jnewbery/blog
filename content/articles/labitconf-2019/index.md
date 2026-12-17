@@ -4,6 +4,6 @@ Category: talks
 Slug: labitconf-2019
 Summary: A talk on Taproot and Schnorr Signatures at LABITCONF 2019 conference in Montevideo.
 
-I gave a talk at LABITCONF 2019 in San Salvador on the upcoming Taproot and
+I gave a talk at LABITCONF 2019 in Montevideo on the upcoming Taproot and
 Schnorr Signatures soft fork. Unfortunately, the video of the talk is not
 available online, but you can see the talk slides [here]({attach}presentation.pdf).

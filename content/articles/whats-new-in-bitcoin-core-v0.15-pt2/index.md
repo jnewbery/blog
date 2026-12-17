@@ -21,7 +21,7 @@ take a look at that article first to familiarise yourself with the concepts and
 terminology used in Bitcoin Core’s fee estimation.
 
 Bitcoin Core v0.15 takes the same framework and makes some substantial
-improvements that makes fee estimation a lot more accurate and reactive to
+improvements that make fee estimation a lot more accurate and reactive to
 changes in prevailing fee rates. Here’s a high-level summary of the changes:
 
 * The algorithm is smarter about making sure enough data has been gathered in
@@ -33,7 +33,7 @@ changes in prevailing fee rates. Here’s a high-level summary of the changes:
   the algorithm should be more precise.
 
 * Estimates are now tracked on 3 different time horizons, which means the
-  estimates adjust more quickly to changes in conditions, and also allow targets
+  estimates adjust more quickly to changes in conditions, and also allows targets
   of up to 1008 blocks (~1 week). Previously only targets of up to 25 blocks could
   be used. This change is really useful for users who want their transaction
   included at some point, but are prepared to wait for a few days to substantially
@@ -63,7 +63,7 @@ be exposed to the user:
   keeping track of every target-bucket pair.
 
 * The estimateSmartFee() calculation previously used a success rate of 95% at the
-  target number of blocks. That’s changed to now requires a 60% success rate at
+  target number of blocks. It now requires a 60% success rate at
   half the target, an 85% rate at target and a 95% rate at double the target.
 
 * The estimateSmartFee() calculation has also been improved so that if it fails to
